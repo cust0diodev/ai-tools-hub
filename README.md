@@ -19,3 +19,9 @@ python3 scripts/run.py
 ## Estado atual
 
 Núcleo em Python, sem dependências, rodando em memória neste repositório. As integrações de cada ferramenta vivem nos projetos delas.
+
+## Na prática
+
+O princípio de saúde por dependência também orienta a operação da BACCA: a página de um produto pode abrir enquanto um serviço por trás dela está indisponível. As verificações precisam distinguir disponibilidade da página e saúde do serviço, sem enviar solicitações reais apenas para testar. Este núcleo continua sendo o exemplo em memória, não o monitor privado de produção.
+
+[Portfólio de soluções BACCA](https://portfolio.baccacompany.tech/)
